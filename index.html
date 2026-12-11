@@ -1,0 +1,128 @@
+
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>个人主页 - Taiyou Pan</title>
+    <!-- 引入 Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- 引入 Font Awesome 图标 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f3f4f6;
+        }
+        .card-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+    </style>
+</head>
+<body class="text-gray-800">
+
+    <!-- 导航栏 -->
+    <nav class="bg-white shadow-sm sticky top-0 z-50">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <div class="flex items-center">
+                    <span class="text-xl font-bold text-indigo-600">Taiyou Pan's Homepage</span>
+                </div>
+                <div class="flex items-center space-x-4">
+                    <a href="#about" class="text-gray-600 hover:text-indigo-600 px-3 py-2 rounded-md text-sm font-medium">关于我</a>
+                    <a href="#contact" class="text-gray-600 hover:text-indigo-600 px-3 py-2 rounded-md text-sm font-medium">联系方式</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 主要内容区域 -->
+    <main class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+        
+        <!-- 个人简介卡片 -->
+        <div id="about" class="bg-white overflow-hidden shadow rounded-lg mb-8 card-hover transition-all duration-300">
+            <div class="px-4 py-5 sm:p-6 flex flex-col md:flex-row items-center md:items-start gap-6">
+                <!-- 头像占位符 -->
+                <div class="flex-shrink-0">
+                    <img class="h-32 w-32 rounded-full object-cover border-4 border-indigo-50" 
+                         src="https://picsum.photos/200/200?random=1" 
+                         alt="Zhang San's profile photo">
+                </div>
+                <div class="flex-1 text-center md:text-left">
+                    <h1 class="text-3xl font-bold text-gray-900">Taiyou Pan </h1>
+                    <p class="mt-1 text-lg text-indigo-600 font-medium"> </p>
+                    <p class="mt-2 text-gray-600 max-w-2xl">
+                        专注于人工智能、机器学习及自然语言处理领域的研究。目前在合肥工业大学攻读硕士学位。
+                        致力于探索大模型在垂直领域的应用与优化。
+                    </p>
+                    
+                    <!-- 社交链接 -->
+                    <div class="mt-4 flex justify-center md:justify-start space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-gray-600">
+                            <i class="fab fa-github text-2xl"></i>
+                        </a>
+                        <a href="#" class="text-blue-400 hover:text-blue-600">
+                            <i class="fab fa-twitter text-2xl"></i>
+                        </a>
+                        <a href="#" class="text-blue-700 hover:text-blue-900">
+                            <i class="fab fa-linkedin text-2xl"></i>
+                        </a>
+                        <a href="#" class="text-red-500 hover:text-red-700">
+                            <i class="fas fa-graduation-cap text-2xl"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 联系方式卡片 (核心需求) -->
+        <div id="contact" class="bg-white overflow-hidden shadow rounded-lg card-hover transition-all duration-300">
+            <div class="px-4 py-5 sm:p-6">
+                <h2 class="text-xl font-bold text-gray-900 mb-4 border-b pb-2">
+                    <i class="fas fa-address-card mr-2 text-indigo-500"></i>联系方式
+                </h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <!-- 邮箱展示 -->
+                    <div class="flex items-center p-4 bg-gray-50 rounded-lg border border-gray-100">
+                        <div class="flex-shrink-0 bg-indigo-100 rounded-full p-3">
+                            <i class="fas fa-envelope text-indigo-600 text-xl"></i>
+                        </div>
+                        <div class="ml-4">
+                            <p class="text-sm font-medium text-gray-500">Email Address</p>
+                            <!-- 请在此处修改为你的真实邮箱 -->
+                            <a href="2025171966@mail.hfut.edu.cn" class="text-lg font-semibold text-gray-900 hover:text-indigo-600 transition-colors">
+                                2025171966@mail.hfut.edu.cn
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- 机构/地址展示 -->
+                    <div class="flex items-center p-4 bg-gray-50 rounded-lg border border-gray-100">
+                        <div class="flex-shrink-0 bg-green-100 rounded-full p-3">
+                            <i class="fas fa-university text-green-600 text-xl"></i>
+                        </div>
+                        <div class="ml-4">
+                            <p class="text-sm font-medium text-gray-500">Affiliation</p>
+                            <p class="text-lg font-semibold text-gray-900">
+                                Hefie University of Technology, China
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <!-- 页脚 -->
+    <footer class="bg-white border-t mt-12">
+        <div class="max-w-5xl mx-auto px-4 py-6 sm:px-6 lg:px-8">
+            <p class="text-center text-gray-500 text-sm">
+                &copy; Taiyou Pan. Built with GitHub Pages.
+            </p>
+        </div>
+    </footer>
+
+</body>
+</html>
